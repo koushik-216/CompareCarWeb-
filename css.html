@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompareWheels</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9; 
+            color: #333;
+        }
+        h1, h2, h3 { color: #2c3e50;}
+        a {text-decoration: none;color: #2c3e50; }
+        a:hover {
+            color: #3498db;
+        }
+        /* Header Styles */
+        header {
+            background-color: #357298;
+            padding: 20px 0;
+        }
+        header h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            margin: 0 20px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+        /* Home Section Styles */
+        #home {
+            text-align: center;
+            padding: 50px;
+            background-color: #ecf0f1;
+        }
+        #home h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        #home p {
+            font-size: 1.2rem;
+        }
+        /* Car Models Section Styles */
+        #models {
+            padding: 50px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        #models h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+        #models div {
+            display: inline-block;
+            width: 30%;
+            margin: 10px;
+            text-align: center;
+        }
+        #models img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        #models p {
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+        /* Car Categories Section Styles */
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        h2 {
+            margin-bottom: 15px;
+        }
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .filter-buttons button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #e0e0e0;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .filter-buttons .active {
+            background-color: #cfe8fc;
+        }
+        .car-categories {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .category {
+            background-color: #eef5fc;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            width: 100px;
+        }
+        .category img {
+            width: 80px;
+            height: auto;
+        }
+        .category p {
+            margin-top: 5px;
+            font-size: 14px;
+        }
+        /* Contact Section Styles */
+        #contact {
+            padding: 60px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        #contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        form {
+            width: 50%;
+            margin: 0 auto;
+            text-align: left;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        label {font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        /* About Section Styles */
+        #about {
+            padding: 5%;
+            background-color: lightgrey;
+            text-align: center;
+        }
+        #about p {
+            font-size: 1.1rem;
+            width: 60%;
+            margin: 0 auto;
+        }
+        /* Footer Styles */
+        footer {text-align: center;padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>CompareWheels</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#models">Car Models</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to CompareWheels</h2>
+        <p>Your ultimate destination for the best cars!</p>
+    </section>
+    <!-- Car Models Section -->
+    <section id="models">
+        <h2>Our Car Models</h2>
+        <div>
+            <h3>Model 1</h3>
+            <img src="xev9e.jpg" alt="Car 1">
+            <p>Description of Car Model 1.</p>
+        </div>
+        <div>
+            <h3>Model 2</h3>
+            <img src="seltos.jpg" alt="Car 2">
+            <p>Description of Car Model 2.</p>
+        </div>
+        <div>
+            <h3>Model 3</h3>
+            <img src="creta.jpg" alt="Car 3">
+            <p>Description of Car Model 3.</p>
+        </div>
+    </section>
+    <!-- Car Categories Section -->
+    <section id="car-categories">
+        <div class="container">
+            <h2>Cars by category</h2>
+            <div class="filter-buttons">
+                <button class="active">Body type</button>
+                <button>Car budget</button>
+                <button>Fuel type</button>
+            </div>
+            <div class="car-categories">
+                <div class="category">
+                    <img src="hatchback.jpg" alt="Hatchback">
+                    <p>Hatchback</p>
+                </div>
+                <div class="category">
+                    <img src="suv.jpg" alt="SUV">
+                    <p>SUV</p>
+                </div>
+                <div class="category">
+                    <img src="sedan.jpg" alt="Sedan">
+                    <p>Sedan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Your email"><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" placeholder="Your message" rows="4" cols="50"></textarea><br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>At CompareWheels, we provide detailed information and reviews on the latest car models, helping you make informed decisions about your next vehicle.</p>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 CompareWheels. All rights reserved.</p>
+    </footer>
+</body>
+</html>
